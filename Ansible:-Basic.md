@@ -22,7 +22,7 @@ To begin exploring Ansible as a means of managing your various servers, you firs
 
 To get Ansible for Rocky Linux 8, first ensure that the Rocky Linux 8 EPEL repository is installed using dnf:
 
-sudo dnf install epel-release
+`sudo dnf install epel-release`
 Once the repository is installed, install Ansible:
 
 sudo dnf install ansible
